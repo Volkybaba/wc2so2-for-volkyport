@@ -1,0 +1,2 @@
+Put the GAMEDAT contents of your own Wing Commander II: Special Operations 2 here.
+(SO2.EXE itself goes at the wc2so2dos folder root, not here.)
